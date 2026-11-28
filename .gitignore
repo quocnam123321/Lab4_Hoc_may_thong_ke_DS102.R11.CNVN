@@ -1,0 +1,8 @@
+/archive/
+/.bai3-pixels-*/
+/.bai4-pixels-*/
+/.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.zip
